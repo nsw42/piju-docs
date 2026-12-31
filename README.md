@@ -46,6 +46,21 @@ may turn out to be part of the solution.
 Once I had sound, audio output was very quiet, so I added a line to my local
 copy of `run.sh` that uses the `amixer` command to set audio output to 100%.
 
+## Troubleshooting: Occasional silence when playing non-MP3 files
+
+PiJu plays MP3 files with `mpg123` and other files (eg `.m4a`) with `mpv`.
+By default, `mpv` tries PipeWire before ALSA. On a system with no PipeWire
+installed (eg Alpine Linux using plain ALSA), `mpv` occasionally hangs
+silently at the start of a track, typically straight after an MP3 track has
+finished: the server reports that the track is playing, but there is no sound.
+
+To fix this, tell `mpv` to use ALSA directly. As root, create the file
+`/etc/mpv/mpv.conf` containing:
+
+```text
+ao=alsa
+```
+
 ## Better quality audio
 
 If you are using one of the audio HATs for the Raspberry Pi (eg I have a
