@@ -21,14 +21,14 @@ eventually bit the bullet and replaced the entire backend.
 
 ## Installation steps
 
-1. Set up the hardware and configure the OS. See <install_hardware_and_os.md>
-1. Add music to the server. See <add_music.md>
+1. Set up the hardware and configure the OS. See [`install_hardware_and_os.md`](install_hardware_and_os.md).
+1. Add music to the server. See [`add_music.md`](add_music.md).
 1. Install the piju server software.
    See <https://github.com/nsw42/piju-server/blob/main/doc/deploy.md>
-1. If relevant, install the touch-screen UI software.
-   See <https://github.com/nsw42/piju-touchscreen/blob/main/README.md>
 1. Install the web ui software.
    See <https://github.com/nsw42/piju-webui/blob/main/doc/deploy.md>
+1. If relevant, install the touch-screen UI software.
+   See <https://github.com/nsw42/piju-touchscreen/blob/main/README.md>
 1. If you're not interested in the web ui, you might want to install lighttpd
    to download music files. See [lighttpd_download.md](lighttpd_download.md)
 
